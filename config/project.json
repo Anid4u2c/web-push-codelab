@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Anid4u2c/schemas/main/json/project.schema.json",
+  "schemaVersion": 1,
+  "id": "web-push-codelab",
+  "name": "Web Push Codelab",
+  "repository": {
+    "owner": "Anid4u2c",
+    "name": "web-push-codelab",
+    "defaultBranch": "master"
+  },
+  "readme": {
+    "type": "custom",
+    "source": "README.md"
+  },
+  "configuration": {
+    "pwa": "config/pwa.json"
+  },
+  "firebase": {
+    "derivedFrom": ".firebaserc",
+    "projectId": "web-push-4u2c"
+  }
+}
